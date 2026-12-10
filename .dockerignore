@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+storage
+assessment-evidence
+docs
+tests
+.nexora-tools

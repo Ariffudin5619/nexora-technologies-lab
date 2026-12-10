@@ -1,0 +1,2 @@
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'nexora_app'@'%';
+GRANT SELECT, INSERT, UPDATE, DELETE ON nexora_db.* TO 'nexora_app'@'%';

@@ -1,0 +1,1 @@
+{"name":"nexora/technologies","require":{"php":">=8.1","ext-pdo":"*","ext-pdo_mysql":"*","ext-fileinfo":"*"}}

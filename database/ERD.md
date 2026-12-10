@@ -1,0 +1,6 @@
+# Business relationships
+
+```mermaid
+erDiagram
+
+```
